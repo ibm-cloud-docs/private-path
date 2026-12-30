@@ -2,7 +2,7 @@
 
 copyright:
   years:  2023, 2026
-lastupdated: "2026-06-09"
+lastupdated: "2026-12-30"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: private-path
 
 {{site.data.keyword.attribute-definition-list}}
 
-# About Private Path
+# Securely deliver services with {{site.data.keyword.cloud_notm}} Private Path
 {: #overview}
 
-The Private Path solution solves security, privacy and complexity problems. Through Private Path, providers can deliver their services over the IBM Cloud private network backbone, ensuring secure and private interactions for consumers. Providers can offer their services to IBM Cloud customers over Private Path using the IBM Cloud infrastructure. Private Path components are used when connecting to IBM Cloud services, and can now be used for third-party applications and services.
+{{site.data.keyword.cloud}} Private Path solves security, privacy, and complexity problems for service providers and consumers, ensuring secure and private interactions over the {{site.data.keyword.cloud_notm}} private network backbone. Providers can offer their services to {{site.data.keyword.cloud_notm}} customers over Private Path using {{site.data.keyword.cloud_notm}} infrastructure. Private Path components connect to {{site.data.keyword.cloud_notm}} services and third-party applications and services.
 {: shortdesc}
 
 The Private Path solution has the following advantages:

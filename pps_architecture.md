@@ -2,7 +2,7 @@
 
 copyright:
   years:  2023, 2026
-lastupdated: "2026-11-03"
+lastupdated: "2026-12-30"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: private-path
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Private Path architecture
+# Private Path architecture: Secure connectivity for {{site.data.keyword.cloud_notm}} services
 {: #private-path-service-architecture}
 
-A Private Path service provides private connectivity for IBM Cloud and third-party services. A Private Path service requires a Private Path network load balancer (NLB) to deploy a service on IBM Cloud and a Virtual Private Endpoint (VPE) gateway for consumers to connect to the service.
+Learn about Private Path architecture, which provides private connectivity for {{site.data.keyword.cloud}} and third-party services. A Private Path service requires a Private Path network load balancer (NLB) to deploy a service on {{site.data.keyword.cloud_notm}} and a Virtual Private Endpoint (VPE) gateway for consumers to connect to the service.
 {: shortdesc}
 
 Figure 1 illustrates the steps required for a Private Path service to connect consumers to provider' services and applications:
