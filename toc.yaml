@@ -16,17 +16,21 @@ toc:
   - navgroup:
       id: overview
       topics:
-      - pps_overview.md
-      - release_notes.md
+      - topic: pps_overview.md
+        navtitle: About Private Path
+      - topic: release_notes.md
+        navtitle: Release notes for Private Path
   - navgroup:
       id: architecture
       topics:
-      - pps_architecture.md
+      - topic: pps_architecture.md
+        navtitle: Private Path architecture
   - navgroup:
       id: howto
       topics:
       - include: ../vpc/ppnlb-create.md
-      - pps_create.md
+      - topic: pps_create.md
+        navtitle: Creating a Private Path service
       - include: ../vpc/pps-verify.md
       - include: ../vpc/pps-publish.md
       - include: ../vpc/vpe-create.md
@@ -36,8 +40,10 @@ toc:
       id: reference
       topics:
       - include: ../vpc/at-events.md
-      - quotas.md
-      - pps_responsibilities.md
+      - topic: quotas.md
+        navtitle: Quotas and service limits for Private Path
+      - topic: pps_responsibilities.md
+        navtitle: Roles and responsibilities
   - navgroup:
       id: help
       topics:

@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years:  2023, 2024
-lastupdated: "2024-11-13"
+  years:  2023, 2026
+lastupdated: "2026-12-30"
 
 keywords:
 
@@ -12,10 +12,13 @@ subcollection: private-path
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Understanding Private Path service roles and responsibilities
+# Roles and responsibilities in {{site.data.keyword.cloud_notm}} Private Path service
 {: #private-path-service-roles-and-responsibilities}
 
-Private Path service is an orchestration service. The roles and responsibilities for Private Path connectivity are shared between the Provider and Consumer, not IBM Cloud. 
+Understand the shared roles and responsibilities between providers and consumers when using {{site.data.keyword.cloud}} Private Path service for secure connectivity.
+{: shortdesc}
+
+Private Path service is an orchestration service. The roles and responsibilities for Private Path connectivity are shared between the Provider and Consumer, not {{site.data.keyword.cloud_notm}}.
 {: note}
 
 As you consume IBM Cloud services, be aware of your roles and responsibilities. For more information, see [Understanding your responsibilities when using Virtual Private Cloud](/docs/vpc?topic=vpc-responsibilities-vpc).

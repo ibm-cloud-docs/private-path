@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2024, 2025
-lastupdated: "2025-04-30"
+  years: 2024, 2026
+lastupdated: "2026-12-30"
 
 keywords:
 
@@ -14,10 +14,10 @@ content-type: release-note
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Release notes for Private Path
+# What's new with {{site.data.keyword.cloud_notm}} Private Path service: Release notes
 {: #private-path-relnotes}
 
-Check back regularly to see what's new with {{site.data.keyword.cloud}} Private Path service.
+Stay up to date with the latest updates and features for {{site.data.keyword.cloud}} Private Path service, including new connectivity options and service enhancements.
 {: shortdesc}
 
 ## 30 April 2025

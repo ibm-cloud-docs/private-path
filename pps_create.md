@@ -2,7 +2,7 @@
 
 copyright:
   years: 2023, 2026
-lastupdated: "2026-11-03"
+lastupdated: "2026-12-30"
 
 keywords:
 
@@ -12,14 +12,14 @@ subcollection: private-path
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Creating a Private Path service
+# Creating a Private Path service in {{site.data.keyword.cloud_notm}}
 {: #private-path-service-about}
+
+Create a Private Path service for VPC using the {{site.data.keyword.cloud}} console, CLI, API, or Terraform to enable and manage private connectivity for hosted {{site.data.keyword.cloud_notm}} and third-party services and applications.
+{: shortdesc}
 
 As a service provider, you are responsible for managing your consumer account IDs. Currently, tracking or validating account IDs is not supported. For more information, see [Responsibilities for managing consumer account IDs](/docs/vpc?topic=vpc-pps-consumer-account-id-responsibilities&interface=ui).
 {: attention}
-
-Private Path services for VPC enable service providers to create and manage private connectivity for hosted IBM Cloud and third-party services and applications. You can create a Private Path service by using the console, CLI, API, or Terraform.
-{: shortdesc}
 
 ## Before you begin
 {: #pps-prerequisites-byb-vpc}
@@ -38,7 +38,7 @@ Before you create a Private Path service, review the following prerequisites:
    You can opt out of this requirement if you are willing to use one of limited predefined set of domains listed in [Registering and verifying ownership of service endpoints (FQDNs)](/docs/private-path?topic=private-path-private-path-service-about&interface=ui#pps-domain-register-verify).
    {: note}
 
-You can create an {{site.data.keyword.cloud}} Private Path service using the console, CLI, API, or Terraform.
+You can create an {{site.data.keyword.cloud_notm}} Private Path service using the console, CLI, API, or Terraform.
 
 ## Creating a Private Path service in the console
 {: #pps-ui-creating-private-path-service}
